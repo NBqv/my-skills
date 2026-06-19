@@ -1,0 +1,31 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "my-skills",
+  "version": "1.0.0",
+  "description": "Personal Claude Code skills collection",
+  "owner": {
+    "name": "NBqv"
+  },
+  "plugins": [
+    {
+      "name": "literature-review",
+      "description": "Conduct a systematic literature review on academic topics",
+      "source": "./literature-review"
+    },
+    {
+      "name": "deep-research",
+      "description": "Research a topic in depth using web and academic sources",
+      "source": "./deep-research"
+    },
+    {
+      "name": "fact-check",
+      "description": "Verify a specific claim with evidence from web and papers",
+      "source": "./fact-check"
+    },
+    {
+      "name": "research-coordinator",
+      "description": "Coordinate complex research tasks with multiple workflows",
+      "source": "./research-coordinator"
+    }
+  ]
+}
