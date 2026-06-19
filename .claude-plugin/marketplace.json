@@ -26,6 +26,11 @@
       "name": "research-coordinator",
       "description": "Coordinate complex research tasks with multiple workflows",
       "source": "./research-coordinator"
+    },
+    {
+      "name": "ppt-generator",
+      "description": "Generate professional PowerPoint presentations from markdown",
+      "source": "./ppt-generator"
     }
   ]
 }
