@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "ppt-generator": {
+      "type": "stdio",
+      "command": "node",
+      "args": ["C:/Users/asus/AppData/Roaming/npm/node_modules/@botrun/mcp-ppt-generator/dist/index.js"],
+      "env": {
+        "PPT_TEMPLATE_DIR": "./ppt_templates",
+        "PPT_OUTPUT_DIR": "./ppt_output"
+      }
+    }
+  }
+}
